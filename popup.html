@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>الحافظة الذكية</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div class="title">
+      <span class="logo">📋</span>
+      <h1>الحافظة الذكية</h1>
+    </div>
+    <div class="actions">
+      <button id="pauseBtn" class="icon-btn" title="إيقاف / تشغيل الحفظ التلقائي">⏸</button>
+      <button id="clearBtn" class="icon-btn danger" title="مسح غير المثبّت">🗑</button>
+    </div>
+  </header>
+
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="ابحث في اللي نسخته..." autofocus />
+  </div>
+
+  <nav id="filters" class="filters">
+    <button class="chip active" data-filter="all">الكل</button>
+    <button class="chip" data-filter="pinned">📌 المثبّت</button>
+    <button class="chip" data-filter="link">🔗 روابط</button>
+    <button class="chip" data-filter="email">✉️ إيميلات</button>
+    <button class="chip" data-filter="code">💻 أكواد</button>
+    <button class="chip" data-filter="phone">📞 أرقام</button>
+    <button class="chip" data-filter="text">📝 نصوص</button>
+  </nav>
+
+  <div id="status" class="status" hidden>الحفظ التلقائي متوقف مؤقتًا</div>
+
+  <ul id="list" class="list"></ul>
+  <div id="empty" class="empty" hidden>
+    <div class="empty-icon">✂️</div>
+    <p>لسه مفيش حاجة هنا.<br />انسخ أي نص من أي صفحة وهيظهر هنا تلقائيًا.</p>
+  </div>
+
+  <div id="toast" class="toast" hidden>اتنسخ ✓</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
